@@ -1,3 +1,11 @@
+# For ThirdSpace reviwer
+
+This is a copy of the of the original vanits X repository because it wouldn't let me add it on thirdpsace for some reason.
+
+This is the link to the original one:
+
+https://github.com/Zoomwag/Vantis-X
+
 # Vantis-X
 
 Vantis-X is a high-performance fixed-wing UAV with a custom-designed flight controller. The aircraft is designed to be fully 3D-printed, with a focus on lightweight construction and integrating the airframe and electronics into one system.
